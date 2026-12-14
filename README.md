@@ -1,5 +1,8 @@
 # Adaptive approximate quantum compiling
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** ADAPT-AQC is preserved here as a reference implementation of the algorithm described in [arXiv:2503.09683](https://arxiv.org/abs/2503.09683). No further updates, bug fixes, or support will be provided.
+
 An open-source implementation of ADAPT-AQC [1], an approximate quantum compiling (AQC) and matrix
 product state (MPS) preparation algorithm.
 As opposed to assuming any particular ansatz structure, ADAPT-AQC adaptively builds
